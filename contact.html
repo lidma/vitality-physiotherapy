@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Book an Appointment | Vitality Physiotherapy Yaoundé</title>
+  <meta name="description"
+    content="Book a physiotherapy assessment at Vitality Physiotherapy in Yaoundé. Contact us for stroke rehabilitation, neurological physiotherapy, and more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <nav class="wrap">
+      <div class="logo">Vitality <span>Physiotherapy</span></div>
+      <div class="navlinks">
+        <a href="services.html">Services</a>
+        <a href="stroke-rehabilitation.html">Stroke &amp; Neuro Rehab</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <a href="contact.html" class="navcta">Book an Assessment</a>
+    </nav>
+  </header>
+
+  <div class="wrap breadcrumb"><a href="index.html">Home</a> / Contact</div>
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Get In Touch</span>
+      <h1>Book your first assessment</h1>
+      <p>Tell us a little about what brings you in, and we'll follow up to schedule your first visit.</p>
+    </div>
+  </section>
+
+  <section class="contact-section">
+    <div class="wrap contact-grid">
+      <div>
+        <form id="bookingForm" onsubmit="return handleSubmit(event)">
+          <div>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" required placeholder="Your name">
+          </div>
+          <div>
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" required placeholder="+237 6XX XXX XXX">
+          </div>
+          <div>
+            <label for="reason">Reason for Visit</label>
+            <select id="reason">
+              <option>Stroke / Neurological Rehabilitation</option>
+              <option>Sports Injury</option>
+              <option>Post-Surgical Recovery</option>
+              <option>Back / Neck Pain</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div>
+            <label for="message">Message (optional)</label>
+            <textarea id="message" placeholder="Tell us a bit about your condition or availability"></textarea>
+          </div>
+          <p class="form-note">This is a portfolio demo form — submissions are not sent anywhere.</p>
+          <button type="submit" class="btn-primary">Request Appointment</button>
+        </form>
+        <div class="confirm" id="confirmMsg">Thank you — this is a demo confirmation. In a live version, our team would
+          follow up within 24 hours to confirm your appointment.</div>
+      </div>
+
+      <div>
+        <div class="info-card">
+          <h3>Clinic Information</h3>
+          <div class="info-row"><span>Location</span><span>Yaoundé, Cameroon</span></div>
+          <div class="info-row"><span>Phone</span><span>+237 6XX XXX XXX</span></div>
+          <div class="info-row"><span>Email</span><span>hello@vitalityphysio.example</span></div>
+          <div class="info-row"><span>Hours</span><span>Mon–Sat, 8am–6pm</span></div>
+        </div>
+        <div class="map-placeholder">Map placeholder — Google Business Profile location would embed here</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="foot-grid">
+      <div>Vitality Physiotherapy — Yaoundé, Cameroon</div>
+      <div>Portfolio project by Lidwine Makamte</div>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
